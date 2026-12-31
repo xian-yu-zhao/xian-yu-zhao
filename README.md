@@ -11,7 +11,6 @@
 
 | 项目 | 一句话说明 |
 | --- | --- |
-| [dsh-memory-evolve](https://github.com/xian-yu-zhao/dsh-memory-evolve) | 跨会话长期记忆 + 自我进化：五轨记忆、git 分支感知、技能与待办管理 |
 | [dsh-context-manager](https://github.com/xian-yu-zhao/dsh-context-manager) | 长会话上下文管理：按条/整轮/预算清理且可恢复，锁定关键消息 |
 | [dsh-stop-all](https://github.com/xian-yu-zhao/dsh-stop-all) | 一键停止整棵对话树 / 子代理 / 后台任务，保留排队输入 |
 | [dsh-team-deliveries](https://github.com/xian-yu-zhao/dsh-team-deliveries) | 子代理交付索引：只读找回原生完成通知与原始事件位置 |
